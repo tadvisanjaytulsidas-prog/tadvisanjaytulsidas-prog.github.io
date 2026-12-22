@@ -51,3 +51,36 @@ img {
   <p>6वाँ ₹10 | 7वाँ ₹20 | 8वें से ₹50</p>
   <button onclick="alert('AI Video Generator और Payment System अभी जोड़ना बाकी है।')">🎥 वीडियो बनाएं</button>
 </section>
+<section style="text-align:center;padding:25px;background:#111;color:white;border-radius:15px;">
+  <h2>🎨 SANJAY CREATOR AI</h2>
+  <h3>📸 AI PHOTO CREATOR</h3>
+  <p>अपनी फोटो अपलोड करें और बताएं कैसी फोटो बनानी है।</p>
+
+  <label>अपनी फोटो चुनें:</label><br><br>
+  <input type="file" id="photoInput" accept="image/*" onchange="previewPhoto(event)">
+
+  <br><br>
+  <img id="photoPreview" style="display:none;max-width:100%;border-radius:12px;">
+
+  <br><br>
+  <label>फोटो कैसी बनानी है?</label><br><br>
+  <textarea id="photoPrompt" placeholder="यहाँ लिखें..." style="width:90%;height:80px;"></textarea>
+
+  <br><br>
+  <button type="button" onclick="alert('असली AI फोटो बनाने की सुविधा जल्द API जोड़ने के बाद चालू होगी।')">
+    ✨ AI फोटो बनाएं
+  </button>
+
+  <p>फोटो बनाना और डाउनलोड करना फ्री रहेगा।</p>
+</section>
+
+<script>
+function previewPhoto(event) {
+  const file = event.target.files[0];
+  if (file) {
+    const preview = document.getElementById('photoPreview');
+    preview.src = URL.createObjectURL(file);
+    preview.style.display = 'block';
+  }
+}
+</script>
